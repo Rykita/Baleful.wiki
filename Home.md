@@ -1,1 +1,2 @@
-Welcome to the Baleful wiki!
+Home page of the Baleful Wiki.
+
